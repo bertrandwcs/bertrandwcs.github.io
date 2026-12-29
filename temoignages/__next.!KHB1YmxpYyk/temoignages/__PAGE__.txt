@@ -1,0 +1,35 @@
+3:"$Sreact.fragment"
+4:"/_next/static/chunks/12zzghlqdi8c5.js"
+5:I[39756,["$4"],"default"]
+6:I[37457,["$4"],"default"]
+b:"/_next/static/chunks/0m52hxsv9ehhe.js"
+c:"/_next/static/chunks/20ulrm8r1ni4p.js"
+d:I[22016,["$4","$b","$c"],""]
+e:I[5500,["$4","$b","$c"],"Image"]
+15:"ViewportBoundary"
+16:I[97367,["$4"],"$15"]
+17:"MetadataBoundary"
+18:I[97367,["$4"],"$17"]
+19:"$Sreact.suspense"
+1a:I[27201,["$4"],"IconMark"]
+8:X
+8:C
+9:X
+a:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$3","c",{"children":[[["$","section",null,{"aria-labelledby":"testimonials-page-title","className":"bg-brand-white","children":["$","div",null,{"className":"mx-auto w-full max-w-content px-page py-8 md:py-10","children":[["$","nav",null,{"aria-label":"Fil d’Ariane","className":"text-[length:var(--public-breadcrumb-size,0.875rem)]","children":["$","ol",null,{"className":"flex flex-wrap items-center gap-y-1 [column-gap:var(--public-breadcrumb-gap,0.5rem)]","children":[[["$","$3","/",{"children":[["$","li",null,{"children":["$","$Ld",null,{"href":"/","className":"text-brand-link hover:underline","children":"Accueil"}]}],["$","li",null,{"aria-hidden":"true","children":"/"}]]}]],["$","li",null,{"aria-current":"page","className":"[font-weight:var(--public-breadcrumb-current-weight,inherit)] [max-width:var(--public-breadcrumb-current-max-width,none)] [overflow-wrap:var(--public-breadcrumb-current-wrap,normal)]","children":"Vos témoignages"}]]}]}],["$","h1",null,{"id":"testimonials-page-title","className":"mt-6 font-heading text-display leading-heading text-brand-heading","children":"Vos témoignages"}]]}]}],["$","div",null,{"className":"XPK7JG_wave","style":{"--wave-height":"48px","--wave-height-mobile":"28px","--wave-source":"var(--brand-white)","--wave-target":"var(--brand-public-section-background)"},"children":["$","svg",null,{"aria-hidden":"true","className":"XPK7JG_svg","focusable":"false","preserveAspectRatio":"none","viewBox":"0 0 1000 100","children":["$","g",null,{"children":[false,["$","path",null,{"d":"M0 38 C140 16 240 53 390 40 C550 25 650 18 790 32 C880 42 945 45 1000 32 L1000 100 L0 100 Z","className":"XPK7JG_foreground"}]]}]}]}],["$","section",null,{"aria-label":"Témoignages","className":"bg-brand-public-section py-10 md:py-12","children":["$","div",null,{"className":"mx-auto w-full max-w-content px-page","children":[[["$","article",null,{"className":"grid items-center gap-8 rounded-card border border-brand-border bg-brand-white p-5 shadow-card sm:p-8 md:grid-cols-[minmax(0,260px)_minmax(0,1fr)]","children":[["$","div",null,{"className":"mx-auto w-full max-w-[260px]","children":["$","$Le",null,{"src":{"src":"/_next/static/media/testimonial.0ts9i19g61qpf.png","width":553,"height":478,"blurWidth":8,"blurHeight":7,"blurDataURL":"data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAHCAYAAAA1WQxeAAAA8klEQVR42gHnABj/ABYVExhCQjhEh4d1jKurlLXM083co6enqWVnaGk0NTY1AJqWjMLOy7Ls7+zH/uTnyP/x8+b/9vj4//P29vrQ0tLUAK+rlcTZ1Lz/wcC2/8/SwP/n69f/vcHA/+vv7v+ztLS0AHJrY4nMtKz+w7ix/8LAtv+0wrn/iJKT/8XZ2PxncHB0AExIPlHItKn1uaao/7u1sf+Sra//kKCi/7bKx+4xODc+ACEhHieElJnfbHmc/4x5nP97gJ7+kZOQ/5SVjdAUFBQZAAcJCg5Nb3u1RGN+yU9VX5FORUh7ZmBYnVpWTYoEBAQGHb2JZuGVkYoAAAAASUVORK5CYII="},"alt":"Attrape-rêves et galets empilés au bord de l’eau","sizes":"(min-width: 768px) 260px, 80vw","className":"h-auto w-full"}]}],["$","figure",null,{"className":"min-w-0","children":[["$","blockquote",null,{"className":"whitespace-pre-line text-body italic leading-body text-brand-text-primary [overflow-wrap:anywhere]","children":[["$","span",null,{"aria-hidden":"true","className":"font-heading text-3xl text-brand-primary","children":["«"," "]}],"Tout d’abord un grand merci pour ce magnifique week end qui m’a permis de découvrir différentes facettes de moi, même celles que je mets une énergie folle à « enterrer »,surtout celles là du reste . Oups, pas confortable! Ta façon de présenter les « choses « , avec beaucoup de rigueur, de structure, de respect pour tout et tout le monde, d’intelligence (à tous niveaux) de générosité , de partages, de rires, de dégustations et de légèreté aussi (Ouf!) J’arrête là ",["$","span",null,{"aria-hidden":"true","className":"font-heading text-3xl text-brand-primary","children":[" ","»"]}]]}],"$Lf"]}]]}],false],"$L10"]}]}],"$L11"],["$L12"],"$L13"]}],"p":"$@14","v":null,"s":"$9"}}]]
+2:[["children",{"s":"temoignages","h":64,"d":{"r":["$","$3","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@7","v":"$8","s":"$9"},"c":"$Qa"}]]
+1:[["children",{"s":"(public)","h":32,"c":"$Q2"}]]
+0:{"t":{"t":{"s":"","h":80,"c":"$Q1"},"h":{"r":["$","$3","h",{"children":[null,["$","$L16",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L18",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$19",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Vos témoignages | Équanimité"}],["$","meta","1",{"name":"description","content":"Vos témoignages sur les rencontres et ateliers d’Équanimité."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"icon","href":"/favicon.ico?favicon.0_36r78qgir-n.ico","sizes":"256x256","type":"image/x-icon"}],["$","$L1a","4",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@1b","v":null,"s":"$9"}},"u":"$@1c","b":"_o8zPDeCfa005bJYh8REs"}
+1d:I[97367,["$4"],"OutletBoundary"]
+:HL["/_next/static/chunks/0if_tljuw66e_.css","style"]
+f:["$","figcaption",null,{"className":"mt-4 text-base font-semibold text-brand-heading [overflow-wrap:anywhere]","children":["— ","Marie vg","$undefined","$undefined"]}]
+10:["$","div",null,{"className":"mt-8 text-center","children":["$","$Ld",null,{"href":"/#cours-ateliers","className":"inline-flex min-h-11 items-center justify-center gap-2 rounded-[9px] px-6 py-2 text-[length:var(--public-button-font-size,0.875rem)] font-semibold transition-colors duration-150 disabled:cursor-not-allowed disabled:opacity-50 motion-reduce:transition-none border border-brand-action-secondary text-brand-action-secondary hover:bg-brand-blue-light","children":["$undefined",["$","span",null,{"children":"Découvrir les ateliers"}],"$undefined"]}]}]
+11:["$","div",null,{"className":"XPK7JG_wave","style":{"--wave-height":"40px","--wave-height-mobile":"24px","--wave-source":"var(--brand-public-section-background)","--wave-target":"var(--brand-public-footer-background)"},"children":["$","svg",null,{"aria-hidden":"true","className":"XPK7JG_svg","focusable":"false","preserveAspectRatio":"none","viewBox":"0 0 1000 100","children":["$","g",null,{"children":[false,["$","path",null,{"d":"M0 38 C140 16 240 53 390 40 C550 25 650 18 790 32 C880 42 945 45 1000 32 L1000 100 L0 100 Z","className":"XPK7JG_foreground"}]]}]}]}]
+12:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/0if_tljuw66e_.css","precedence":"next"}]
+13:["$","$L1d",null,{"children":["$","$19",null,{"name":"Next.MetadataOutlet","children":"$@1e"}]}]
+1c:true
+9:300
+1e:null
+9:C
+7:"$undefined"
+1b:"$undefined"
+14:"$undefined"

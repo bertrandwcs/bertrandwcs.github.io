@@ -1,0 +1,34 @@
+3:"$Sreact.fragment"
+4:"/_next/static/chunks/12zzghlqdi8c5.js"
+5:I[39756,["$4"],"default"]
+6:I[37457,["$4"],"default"]
+d:"/_next/static/chunks/0m52hxsv9ehhe.js"
+e:"/_next/static/chunks/20ulrm8r1ni4p.js"
+f:I[22016,["$4","$d","$e"],""]
+14:"ViewportBoundary"
+15:I[97367,["$4"],"$14"]
+16:"MetadataBoundary"
+17:I[97367,["$4"],"$16"]
+18:"$Sreact.suspense"
+19:I[27201,["$4"],"IconMark"]
+8:X
+8:C
+9:X
+c:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$3","c",{"children":[[["$","section",null,{"aria-labelledby":"article-title","className":"bg-brand-white","children":["$","div",null,{"className":"mx-auto w-full max-w-content px-page py-8 md:py-10","children":[["$","nav",null,{"aria-label":"Fil d’Ariane","className":"text-[length:var(--public-breadcrumb-size,0.875rem)]","children":["$","ol",null,{"className":"flex flex-wrap items-center gap-y-1 [column-gap:var(--public-breadcrumb-gap,0.5rem)]","children":[[["$","$3","/",{"children":[["$","li",null,{"children":["$","$Lf",null,{"href":"/","className":"text-brand-link hover:underline","children":"Accueil"}]}],["$","li",null,{"aria-hidden":"true","children":"/"}]]}],["$","$3","/blog",{"children":[["$","li",null,{"children":["$","$Lf",null,{"href":"/blog","className":"text-brand-link hover:underline","children":"Le blog"}]}],["$","li",null,{"aria-hidden":"true","children":"/"}]]}]],["$","li",null,{"aria-current":"page","className":"[font-weight:var(--public-breadcrumb-current-weight,inherit)] [max-width:var(--public-breadcrumb-current-max-width,none)] [overflow-wrap:var(--public-breadcrumb-current-wrap,normal)]","children":"Vivacité adolescence"}]]}]}],["$","div",null,{"className":"mt-6 flex flex-wrap items-center gap-3 text-sm text-brand-text-secondary","children":[["$","span",null,{"className":"rounded-full bg-brand-primary px-3 py-1 font-semibold text-brand-white","children":"Non classé"}],["$","time",null,{"dateTime":"2026-07-29","children":"29 juillet 2026"}],"$undefined"]}],["$","h1",null,{"id":"article-title","className":"mt-5 font-heading text-display leading-heading text-brand-heading [overflow-wrap:anywhere]","children":"Vivacité adolescence"}]]}]}],["$","div",null,{"className":"XPK7JG_wave","style":{"--wave-height":"48px","--wave-height-mobile":"28px","--wave-source":"var(--brand-white)","--wave-target":"var(--brand-public-section-background)"},"children":["$","svg",null,{"aria-hidden":"true","className":"XPK7JG_svg","focusable":"false","preserveAspectRatio":"none","viewBox":"0 0 1000 100","children":["$","g",null,{"children":[false,["$","path",null,{"d":"M0 38 C140 16 240 53 390 40 C550 25 650 18 790 32 C880 42 945 45 1000 32 L1000 100 L0 100 Z","className":"XPK7JG_foreground"}]]}]}]}],["$","section",null,{"aria-label":"Article","className":"bg-brand-public-section py-10 [overflow-wrap:anywhere] md:py-12","children":["$","div",null,{"className":"mx-auto w-full max-w-content px-page","children":["$","div",null,{"className":"mx-auto max-w-3xl space-y-6","children":[["$","article",null,{"className":"rounded-card border border-brand-border bg-brand-white p-5 shadow-card sm:p-8","children":[["$","div",null,{"className":"mb-8 flex min-h-40 items-center justify-center rounded-lg bg-brand-blue-light text-sm text-brand-text-secondary","children":"Image à venir"}],["$","p",null,{"className":"leading-body text-brand-text-secondary","children":"Le contenu de cet article reste à compléter."}]]}],"$undefined","$undefined",["$","$Lf",null,{"href":"/blog","className":"inline-flex min-h-11 items-center justify-center gap-2 rounded-[9px] px-6 py-2 text-[length:var(--public-button-font-size,0.875rem)] font-semibold transition-colors duration-150 disabled:cursor-not-allowed disabled:opacity-50 motion-reduce:transition-none border border-brand-action-secondary text-brand-action-secondary hover:bg-brand-blue-light","children":["$undefined",["$","span",null,{"children":"← Retour aux articles"}],"$undefined"]}]]}]}]}],["$","div",null,{"className":"XPK7JG_wave","style":{"--wave-height":"40px","--wave-height-mobile":"24px","--wave-source":"var(--brand-public-section-background)","--wave-target":"var(--brand-public-footer-background)"},"children":["$","svg",null,{"aria-hidden":"true","className":"XPK7JG_svg","focusable":"false","preserveAspectRatio":"none","viewBox":"0 0 1000 100","children":["$","g",null,{"children":[false,"$L10"]}]}]}]],["$L11"],"$L12"]}],"p":"$@13","v":null,"s":"$9"}}]]
+a:[["children",{"s":{"n":"slug","t":"d","k":"vivacite-adolescence","s":[]},"h":96,"d":{"r":["$","$3","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@b","v":"$8","s":"$9"},"c":"$Qc"}]]
+2:[["children",{"s":"blog","h":64,"d":{"r":["$","$3","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@7","v":"$8","s":"$9"},"c":"$Qa"}]]
+1:[["children",{"s":"(public)","h":32,"c":"$Q2"}]]
+0:{"t":{"t":{"s":"","h":80,"c":"$Q1"},"h":{"r":["$","$3","h",{"children":[null,["$","$L15",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L17",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$18",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Vivacité adolescence | Équanimité"}],["$","meta","1",{"name":"description","content":"Vivacité adolescence"}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"icon","href":"/favicon.ico?favicon.0_36r78qgir-n.ico","sizes":"256x256","type":"image/x-icon"}],["$","$L19","4",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@1a","v":null,"s":"$9"}},"u":"$@1b","b":"_o8zPDeCfa005bJYh8REs"}
+1c:I[97367,["$4"],"OutletBoundary"]
+:HL["/_next/static/chunks/0if_tljuw66e_.css","style"]
+10:["$","path",null,{"d":"M0 38 C140 16 240 53 390 40 C550 25 650 18 790 32 C880 42 945 45 1000 32 L1000 100 L0 100 Z","className":"XPK7JG_foreground"}]
+11:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/0if_tljuw66e_.css","precedence":"next"}]
+12:["$","$L1c",null,{"children":["$","$18",null,{"name":"Next.MetadataOutlet","children":"$@1d"}]}]
+1b:true
+9:300
+1d:null
+9:C
+b:"$undefined"
+7:"$undefined"
+1a:"$undefined"
+13:"$undefined"

@@ -1,0 +1,37 @@
+3:"$Sreact.fragment"
+4:"/_next/static/chunks/12zzghlqdi8c5.js"
+5:I[39756,["$4"],"default"]
+6:I[37457,["$4"],"default"]
+d:"/_next/static/chunks/0m52hxsv9ehhe.js"
+e:"/_next/static/chunks/20ulrm8r1ni4p.js"
+f:I[22016,["$4","$d","$e"],""]
+10:I[5500,["$4","$d","$e"],"Image"]
+17:"ViewportBoundary"
+18:I[97367,["$4"],"$17"]
+19:"MetadataBoundary"
+1a:I[97367,["$4"],"$19"]
+1b:"$Sreact.suspense"
+1c:I[27201,["$4"],"IconMark"]
+8:X
+8:C
+9:X
+c:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$3","c",{"children":[[["$","section",null,{"aria-labelledby":"article-title","className":"bg-brand-white","children":["$","div",null,{"className":"mx-auto w-full max-w-content px-page py-8 md:py-10","children":[["$","nav",null,{"aria-label":"Fil d’Ariane","className":"text-[length:var(--public-breadcrumb-size,0.875rem)]","children":["$","ol",null,{"className":"flex flex-wrap items-center gap-y-1 [column-gap:var(--public-breadcrumb-gap,0.5rem)]","children":[[["$","$3","/",{"children":[["$","li",null,{"children":["$","$Lf",null,{"href":"/","className":"text-brand-link hover:underline","children":"Accueil"}]}],["$","li",null,{"aria-hidden":"true","children":"/"}]]}],["$","$3","/blog",{"children":[["$","li",null,{"children":["$","$Lf",null,{"href":"/blog","className":"text-brand-link hover:underline","children":"Le blog"}]}],["$","li",null,{"aria-hidden":"true","children":"/"}]]}]],["$","li",null,{"aria-current":"page","className":"[font-weight:var(--public-breadcrumb-current-weight,inherit)] [max-width:var(--public-breadcrumb-current-max-width,none)] [overflow-wrap:var(--public-breadcrumb-current-wrap,normal)]","children":"La grenouille"}]]}]}],["$","div",null,{"className":"mt-6 flex flex-wrap items-center gap-3 text-sm text-brand-text-secondary","children":[["$","span",null,{"className":"rounded-full bg-brand-primary px-3 py-1 font-semibold text-brand-white","children":"Humeur"}],["$","time",null,{"dateTime":"2026-08-26","children":"26 août 2026"}],"$undefined"]}],["$","h1",null,{"id":"article-title","className":"mt-5 font-heading text-display leading-heading text-brand-heading [overflow-wrap:anywhere]","children":"La grenouille"}]]}]}],["$","div",null,{"className":"XPK7JG_wave","style":{"--wave-height":"48px","--wave-height-mobile":"28px","--wave-source":"var(--brand-white)","--wave-target":"var(--brand-public-section-background)"},"children":["$","svg",null,{"aria-hidden":"true","className":"XPK7JG_svg","focusable":"false","preserveAspectRatio":"none","viewBox":"0 0 1000 100","children":["$","g",null,{"children":[false,["$","path",null,{"d":"M0 38 C140 16 240 53 390 40 C550 25 650 18 790 32 C880 42 945 45 1000 32 L1000 100 L0 100 Z","className":"XPK7JG_foreground"}]]}]}]}],["$","section",null,{"aria-label":"Article","className":"bg-brand-public-section py-10 [overflow-wrap:anywhere] md:py-12","children":["$","div",null,{"className":"mx-auto w-full max-w-content px-page","children":["$","div",null,{"className":"mx-auto max-w-3xl space-y-6","children":[["$","article",null,{"className":"rounded-card border border-brand-border bg-brand-white p-5 shadow-card sm:p-8","children":[["$","figure",null,{"className":"mb-8","children":[["$","$L10",null,{"src":{"src":"/_next/static/media/la_grenouille.2a-ux2zdy7kmk.jpg","width":320,"height":227,"blurWidth":8,"blurHeight":6,"blurDataURL":"data:image/jpeg;base64,/9j/4AAQSkZJRgABAgAAAQABAAD/wAARCAAGAAgDAREAAhEBAxEB/9sAQwAKBwcIBwYKCAgICwoKCw4YEA4NDQ4dFRYRGCMfJSQiHyIhJis3LyYpNCkhIjBBMTQ5Oz4+PiUuRElDPEg3PT47/9sAQwEKCwsODQ4cEBAcOygiKDs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7/8QAHwAAAQUBAQEBAQEAAAAAAAAAAAECAwQFBgcICQoL/8QAtRAAAgEDAwIEAwUFBAQAAAF9AQIDAAQRBRIhMUEGE1FhByJxFDKBkaEII0KxwRVS0fAkM2JyggkKFhcYGRolJicoKSo0NTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uHi4+Tl5ufo6erx8vP09fb3+Pn6/8QAHwEAAwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoL/8QAtREAAgECBAQDBAcFBAQAAQJ3AAECAxEEBSExBhJBUQdhcRMiMoEIFEKRobHBCSMzUvAVYnLRChYkNOEl8RcYGRomJygpKjU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6goOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3uLm6wsPExcbHyMnK0tPU1dbX2Nna4uPk5ebn6Onq8vP09fb3+Pn6/9oADAMBAAIRAxEAPwCPULW58ySUyr8xyQB6VyVNGmYtNn//2Q=="},"alt":"Aquarelle représentant un étang et des roseaux","priority":true,"sizes":"(min-width: 768px) 700px, 90vw","className":"mx-auto h-auto max-h-[34rem] w-auto max-w-full rounded-lg object-contain"}],"$undefined"]}],"$L11"]}],"$undefined","$undefined","$L12"]}]}]}],"$L13"],["$L14"],"$L15"]}],"p":"$@16","v":null,"s":"$9"}}]]
+a:[["children",{"s":{"n":"slug","t":"d","k":"la-grenouille","s":[]},"h":96,"d":{"r":["$","$3","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@b","v":"$8","s":"$9"},"c":"$Qc"}]]
+2:[["children",{"s":"blog","h":64,"d":{"r":["$","$3","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@7","v":"$8","s":"$9"},"c":"$Qa"}]]
+1:[["children",{"s":"(public)","h":32,"c":"$Q2"}]]
+0:{"t":{"t":{"s":"","h":80,"c":"$Q1"},"h":{"r":["$","$3","h",{"children":[null,["$","$L18",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L1a",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$1b",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"La grenouille | Équanimité"}],["$","meta","1",{"name":"description","content":"La grenouille"}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"icon","href":"/favicon.ico?favicon.0_36r78qgir-n.ico","sizes":"256x256","type":"image/x-icon"}],["$","$L1c","4",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@1d","v":null,"s":"$9"}},"u":"$@1e","b":"_o8zPDeCfa005bJYh8REs"}
+1f:I[97367,["$4"],"OutletBoundary"]
+:HL["/_next/static/chunks/0if_tljuw66e_.css","style"]
+11:["$","p",null,{"className":"leading-body text-brand-text-secondary","children":"Le contenu de cet article reste à compléter."}]
+12:["$","$Lf",null,{"href":"/blog","className":"inline-flex min-h-11 items-center justify-center gap-2 rounded-[9px] px-6 py-2 text-[length:var(--public-button-font-size,0.875rem)] font-semibold transition-colors duration-150 disabled:cursor-not-allowed disabled:opacity-50 motion-reduce:transition-none border border-brand-action-secondary text-brand-action-secondary hover:bg-brand-blue-light","children":["$undefined",["$","span",null,{"children":"← Retour aux articles"}],"$undefined"]}]
+13:["$","div",null,{"className":"XPK7JG_wave","style":{"--wave-height":"40px","--wave-height-mobile":"24px","--wave-source":"var(--brand-public-section-background)","--wave-target":"var(--brand-public-footer-background)"},"children":["$","svg",null,{"aria-hidden":"true","className":"XPK7JG_svg","focusable":"false","preserveAspectRatio":"none","viewBox":"0 0 1000 100","children":["$","g",null,{"children":[false,["$","path",null,{"d":"M0 38 C140 16 240 53 390 40 C550 25 650 18 790 32 C880 42 945 45 1000 32 L1000 100 L0 100 Z","className":"XPK7JG_foreground"}]]}]}]}]
+14:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/0if_tljuw66e_.css","precedence":"next"}]
+15:["$","$L1f",null,{"children":["$","$1b",null,{"name":"Next.MetadataOutlet","children":"$@20"}]}]
+1e:true
+9:300
+20:null
+9:C
+b:"$undefined"
+7:"$undefined"
+1d:"$undefined"
+16:"$undefined"

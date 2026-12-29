@@ -1,0 +1,1 @@
+self.__SSG_MANIFEST=new Set(["\u002Factivites\u002F[slug]","\u002Fadmin\u002F[module]","\u002Fblog\u002F[slug]"]);self.__SSG_MANIFEST_CB&&self.__SSG_MANIFEST_CB()
